@@ -2,7 +2,7 @@
 
 **Human-centred fuzzy decision support for IT incident prioritization**
 
-🔗 **Live app:** [live app](https://human-centred-fuzzy-decision-support-for-it-incident.streamlit.app/)](https://fuzzydesk.streamlit.app)
+🔗 **Live app:** [live app](https://human-centred-fuzzy-decision-support-for-it-incident.streamlit.app/)
 
 Designed by Elise Høimyr, credit to Sampson Twene for the initial app skeleton and its contents. The fuzzy model was developed all together with **Sara Fagella**, **Sampson Twene** and **Alec Imhof**. 
 
